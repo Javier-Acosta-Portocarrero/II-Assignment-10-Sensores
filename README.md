@@ -20,9 +20,9 @@ Como dispongo de un iPhone y la aplicación se ha compilado para Android, tuve q
 
 En los siguientes vídeos se puede observar cómo se van actualizando los valores de los distintos sensores en la interfaz durante la ejecución de la aplicación.
 
-[Vídeo de funcionamiento del panel de sensores dentro de mi piso](./media/panel-interior.mp4)
+[Vídeo de funcionamiento del panel de sensores dentro de mi piso](./media/panel-interior.gif)
 
-[Vídeo de funcionamiento del panel de sensores en la calle](./media/panel-exterior.mp4)
+[Vídeo de funcionamiento del panel de sensores en la calle](./media/panel-exterior.gif)
 
 ## Ejercicio 2
 
@@ -77,7 +77,7 @@ Al igual que en el ejercicio anterior, para realizar las pruebas de este ejercic
 
 En el siguiente vídeo se puede comprobar el funcionamiento del desplazamiento del personaje utilizando el acelerómetro del móvil. Se muestra cómo el personaje se desplaza más rápido o más lento en función de la inclinación del dispositivo, así como la ejecución de la animación de ataque al tocar la pantalla.
 
-[Vídeo de funcionamiento del personaje](./media/movimiento-personaje.mp4)
+[Vídeo de funcionamiento del personaje](./media/movimiento-personaje.gif)
 
 ## Resultados de la práctica
 
