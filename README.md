@@ -20,8 +20,9 @@ Como dispongo de un iPhone y la aplicación se ha compilado para Android, tuve q
 
 En los siguientes vídeos se puede observar cómo se van actualizando los valores de los distintos sensores en la interfaz durante la ejecución de la aplicación.
 
+En interior:
 ![Vídeo de funcionamiento del panel de sensores dentro de mi piso](./media/panel-interior.gif)
-
+En exterior:
 ![Vídeo de funcionamiento del panel de sensores en la calle](./media/panel-exterior.gif)
 
 ## Ejercicio 2
