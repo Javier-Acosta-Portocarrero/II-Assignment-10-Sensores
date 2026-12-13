@@ -132,8 +132,8 @@ public class MobilePlayerController : MonoBehaviour
 
     void SetMovementAnimation(float moveX, float moveZ)
     {
-        animator.SetFloat("MoveX", moveX);
-        animator.SetFloat("MoveZ", moveZ);
+        animator.SetFloat("InputX", moveX);
+        animator.SetFloat("InputY", moveZ);
     }
 
     void UpdateGPS()
